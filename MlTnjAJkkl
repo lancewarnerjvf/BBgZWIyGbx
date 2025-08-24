@@ -1,0 +1,37 @@
+```python
+import random
+
+fruits = ["apple", "banana", "orange", "grape", "watermelon"]
+selected_fruit = random.choice(fruits)
+print("Selected fruit:", selected_fruit)
+
+numbers = [1, 2, 3, 4, 5]
+random.shuffle(numbers)
+print("Shuffled numbers:", numbers)
+
+num1 = random.randint(1, 10)
+num2 = random.randint(1, 10)
+result = num1 + num2
+print("Sum of", num1, "and", num2, "is:", result)
+
+colors = ["red", "blue", "green", "yellow"]
+for color in colors:
+    print("Color:", color)
+
+random_number = random.random()
+print("Random number between 0 and 1:", random_number)
+
+dice_roll = random.randint(1, 6)
+print("Dice roll:", dice_roll)
+
+temperature = random.uniform(20.5, 30.5)
+print("Temperature:", temperature)
+
+names = ["Alice", "Bob", "Charlie", "David"]
+group = random.sample(names, 2)
+print("Selected group:", group)
+
+cards = ["A", "2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K"]
+hand = random.choices(cards, k=5)
+print("Poker hand:", hand)
+```
